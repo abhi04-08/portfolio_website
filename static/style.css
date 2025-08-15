@@ -1,0 +1,99 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #b89393;
+}
+header{
+    padding: 20px;
+    background: #333;
+    color: #fff;
+}
+h1{
+    text-align: center;
+    font-size: 3.5em;
+}
+#title{
+    margin: 0;
+    font-size: 1.3em;
+    text-align: center;
+}
+nav a{
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+    text-align: center;
+    align-items: center;
+}
+form{
+    background: rgb(111, 88, 88);
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    align-content: center;
+    display: block;
+    max-width: 400px;
+    max-height: 700px;
+    text-align: center;
+    margin-left: 520px;
+}
+.name{
+    padding: 10px;
+}
+.name input{
+    border-radius: 5px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+    padding: 10px;
+}
+.name textarea{
+    border-radius: 5px;
+    padding: 10px;
+}
+
+button{
+    border-radius: 5px;
+    background-color: rgb(47, 220, 47);
+    padding: 10px;
+    max-width: 70px;
+    margin-top: 10px;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+.section{
+    align-content: center;
+    text-align: center;
+    margin-top: 10px;
+    border: 2px solid black;
+    max-width: 1000px;
+    align-items: center;
+    margin-left: 220px;
+    height: 250px;
+    background-color: rgb(133, 125, 114);
+    border-radius: 20px;
+}
+.about{
+    font-size: 1.5em;
+}
+.about h2{
+    font-size: 2em;
+    color: white;
+}
+.projects h2{
+    color: white;
+    font-size: 2em;
+}
+.projects ul li{
+    list-style: none;
+    padding: 10px;
+    font-size: 1.5em;
+}
+#success{
+    text-align: center;
+    font-size: 1.3em;
+}
+.success_page a {
+    text-align: center;
+    margin-left: 700px;
+}
